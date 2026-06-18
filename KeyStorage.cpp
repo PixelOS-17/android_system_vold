@@ -18,6 +18,7 @@
 
 #include "Checkpoint.h"
 #include "Keystore.h"
+#include "RandUtils.h"
 #include "Utils.h"
 
 #include <algorithm>
@@ -48,7 +49,6 @@ namespace vold {
 
 const KeyAuthentication kEmptyAuthentication{""};
 
-static constexpr size_t AES_KEY_BYTES = 32;
 static constexpr size_t GCM_NONCE_BYTES = 12;
 static constexpr size_t GCM_MAC_BYTES = 16;
 static constexpr size_t SECDISCARDABLE_BYTES = 1 << 14;
